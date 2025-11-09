@@ -1,0 +1,14 @@
+{
+  "n_cells": 400,
+  "n_genes": 250,
+  "n_peaks": 300,
+  "n_peak_gene_links": 38,
+  "n_network_edges": 7,
+  "top_regulators": {
+    "FOS": 5,
+    "FOSB": 1,
+    "STAT1": 1
+  },
+  "mean_tf_correlation": 0.5736483828348975,
+  "mean_peak_correlation": 0.3586834931412354
+}
